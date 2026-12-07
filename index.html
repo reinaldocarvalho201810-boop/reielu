@@ -3,104 +3,266 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100c08">
+
 <title>Restaurante e Hamburgueria REI E LU</title>
 
-<meta property="og:title" content="Restaurante e Hamburgueria REI E LU">
-<meta property="og:description" content="Almoço, jantar e hambúrgueres deliciosos! Faça seu pedido em Confresa-MT.">
+<meta name="description" content="Faça seu pedido no Restaurante e Hamburgueria REI E LU. Entrega ou retirada no balcão em Confresa-MT.">
+
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://reinaldocarvalho201810-boop.github.io/reielu/logo.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="REI E LU">
+<meta property="og:title" content="Restaurante e Hamburgueria REI E LU">
+<meta property="og:description" content="Faça seu pedido! Almoço, jantar e lanches. Entrega ou retirada no balcão.">
+<meta property="og:url" content="https://reinaldocarvalho201810-boop.github.io/reielu/">
+<meta property="og:image" content="https://reinaldocarvalho201810-boop.github.io/reielu/file_00000000b40c820eb41fc5f72ea8253a.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Logomarca REI E LU">
+
+<link rel="icon" type="image/png" href="file_00000000b40c820eb41fc5f72ea8253a.png">
 
 <style>
-*{box-sizing:border-box}
-body{
-margin:0;
-background:#100d08;
-color:white;
-font-family:Arial,sans-serif;
-text-align:center;
+* {
+  box-sizing: border-box;
 }
-main{
-max-width:550px;
-margin:auto;
-padding:30px 20px;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: radial-gradient(ellipse at top,#382612,#100c08 55%,#050505);
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.logo{
-width:220px;
-max-width:90%;
-border-radius:50%;
+
+main {
+  width: 100%;
+  max-width: 480px;
+  padding: 30px 22px;
+  text-align: center;
 }
-.coroa{
-font-size:65px;
+
+.logo {
+  width: 280px;
+  max-width: 90%;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 20px;
+  filter: drop-shadow(0 0 18px #d4af3735);
 }
-h1{
-color:#e9bd59;
-font-size:52px;
-margin:10px 0;
+
+h1 {
+  font-size: 40px;
+  color: #eac76c;
+  margin: 12px 0;
+  letter-spacing: 3px;
 }
-h2{
-color:#e9bd59;
-font-size:20px;
+
+h2 {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: #eac76c;
 }
-p{
-line-height:1.6;
+
+.slogan {
+  font-size: 16px;
+  color: #eeeeee;
+  line-height: 1.6;
 }
-.botao{
-display:block;
-padding:20px;
-margin:20px 0;
-border-radius:12px;
-background:#e9bd59;
-color:#171008;
-font-weight:bold;
-text-decoration:none;
+
+.categorias {
+  color: #eac76c;
+  font-size: 15px;
+  margin: 22px 0;
 }
-.whatsapp{
-background:#168b45;
-color:white;
+
+.linha {
+  height: 1px;
+  background: linear-gradient(90deg,transparent,#a78238,transparent);
+  margin: 24px 0;
 }
-footer{
-color:#e9bd59;
-font-size:14px;
-margin-top:30px;
+
+.botao-pedido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 22px 14px;
+  background: linear-gradient(145deg,#fff0b0,#e5bb50,#bd861c);
+  border: 2px solid #ffe5a0;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #201504;
+  box-shadow: 0 8px 25px #d4af3740;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.botao-pedido:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px #d4af3770;
+}
+
+.botao-pedido:active {
+  transform: scale(.97);
+}
+
+.botao-pedido:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 5px;
+}
+
+.botao-pedido strong {
+  display: block;
+  font-size: clamp(17px,5vw,23px);
+  font-weight: 900;
+}
+
+.botao-pedido small {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 7px;
+}
+
+.icone {
+  font-size: 28px;
+}
+
+.entrega {
+  font-size: 15px;
+  color: #eeeeee;
+  margin: 20px 0;
+}
+
+.pagamento-titulo {
+  font-size: 13px;
+  color: #eac76c;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.pagamentos {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 8px;
+}
+
+.pagamento {
+  padding: 12px 3px;
+  background: #ffffff08;
+  border: 1px solid #b8944035;
+  border-radius: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.pagamento span {
+  display: block;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+footer {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #c9b58a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .botao-pedido {
+    transition: none;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <main>
 
-<div class="coroa">👑</div>
-
-<img class="logo" src="logo.png" alt="REI E LU" onerror="this.style.display='none'">
+<img class="logo"
+src="file_00000000b40c820eb41fc5f72ea8253a.png"
+alt="Logomarca Restaurante e Hamburgueria REI E LU">
 
 <h2>RESTAURANTE E HAMBURGUERIA</h2>
 
 <h1>REI E LU</h1>
 
-<p>O sabor que conquista você!</p>
-
-<p>
-🍛 Almoço e jantar<br>
-🍔 Hambúrgueres e lanches<br>
-🔥 Espetinhos deliciosos
+<p class="slogan">
+Qualidade e sabor em cada pedido.
 </p>
 
-<a class="botao" href="https://loja.menu/reielu">
-🍔 ACESSAR CARDÁPIO E FAZER PEDIDO
+<p class="categorias">
+🍛 Almoço • 🍔 Lanches • 🍢 Jantar
+</p>
+
+<div class="linha"></div>
+
+<a class="botao-pedido"
+href="https://loja.menu/reielu"
+aria-label="Faça seu pedido no cardápio digital REI E LU">
+
+<span class="icone" aria-hidden="true">🛒</span>
+
+<span>
+<strong>FAÇA SEU PEDIDO</strong>
+<small>CLIQUE NO LINK</small>
+</span>
+
+<span class="icone" aria-hidden="true">›</span>
+
 </a>
 
-<a class="botao whatsapp" href="https://wa.me/5566984224442">
-📲 PEDIR PELO WHATSAPP
-</a>
+<p class="entrega">
+🛵 Entrega ou retirada no balcão
+</p>
 
-<p>🛵 Delivery e retirada no balcão</p>
+<div class="linha"></div>
+
+<h3 class="pagamento-titulo">
+FORMAS DE PAGAMENTO
+</h3>
+
+<div class="pagamentos">
+
+<div class="pagamento">
+<span>📲</span>
+PIX
+</div>
+
+<div class="pagamento">
+<span>🌐</span>
+Pagamento online
+</div>
+
+<div class="pagamento">
+<span>💳</span>
+Cartão de crédito
+</div>
+
+<div class="pagamento">
+<span>💵</span>
+Dinheiro
+</div>
+
+</div>
+
+<div class="linha"></div>
 
 <footer>
+📍 Confresa — Mato Grosso<br>
 Restaurante e Hamburgueria REI E LU<br>
-Confresa - Mato Grosso
+Todos os direitos reservados.
 </footer>
 
 </main>
+
 </body>
 </html>
